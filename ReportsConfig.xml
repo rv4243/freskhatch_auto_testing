@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extentreports>
+    <configuration>
+        <theme>STANDARD</theme>
+        <encoding>UTF-8</encoding>
+        <protocol>HTTPS</protocol>
+        <timelineEnabled>true</timelineEnabled>
+        <offlineMode>true</offlineMode>
+        <documentTitle>FreshKatch Automation Report</documentTitle>
+        <reportName>FreshKatch Unified Test Execution</reportName>
+        <timeStampFormat>yyyy-MM-dd HH:mm:ss</timeStampFormat>
+        <scripts>
+            <![CDATA[
+                $(document).ready(function() { });
+            ]]>
+        </scripts>
+        <styles>
+            <![CDATA[
+                .badge-primary { background-color: #2563eb; }
+            ]]>
+        </styles>
+    </configuration>
+</extentreports>

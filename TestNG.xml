@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="FreshKatch Master Test Suite" verbose="1" parallel="false">
+    <listeners>
+        <listener class-name="listeners.Transformer"/>
+    </listeners>
+
+    <parameter name="browser" value="chrome"/>
+
+    <suite-files>
+        <suite-file path="Orders_TestNG.xml"/>
+        <suite-file path="Customers_TestNG.xml"/>
+        <suite-file path="BeatPlanning_TestNG.xml"/>
+        <suite-file path="Postal_TestNG.xml"/>
+        <suite-file path="FreshkatchApi_TestNG.xml"/>
+        <suite-file path="DeliveryTrack_TestNG.xml"/>
+    </suite-files>
+</suite>

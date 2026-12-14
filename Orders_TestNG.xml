@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="FreshKatch Orders UI Suite" verbose="1" parallel="false">
+    <listeners>
+        <listener class-name="listeners.Transformer"/>
+    </listeners>
+    <parameter name="browser" value="chrome"/>
+    <parameter name="sheetName" value="Orders"/>
+    <test name="Orders UI Tests">
+        <classes>
+            <class name="testCase.OrdersTest"/>
+        </classes>
+    </test>
+</suite>
